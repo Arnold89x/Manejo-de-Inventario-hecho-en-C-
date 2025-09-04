@@ -1,0 +1,57 @@
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\bin\Debug\net9.0\EX.MICROSOFT-CODES.exe
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\bin\Debug\net9.0\EX.MICROSOFT-CODES.deps.json
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\bin\Debug\net9.0\EX.MICROSOFT-CODES.runtimeconfig.json
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\bin\Debug\net9.0\EX.MICROSOFT-CODES.dll
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\bin\Debug\net9.0\EX.MICROSOFT-CODES.pdb
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\obj\Debug\net9.0\EX.MICROSOFT-CODES.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\obj\Debug\net9.0\EX.MICROSOFT-CODES.AssemblyInfoInputs.cache
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\obj\Debug\net9.0\EX.MICROSOFT-CODES.AssemblyInfo.cs
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\obj\Debug\net9.0\EX.MICROSOFT-CODES.csproj.CoreCompileInputs.cache
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\obj\Debug\net9.0\EX.MICROSOFT-CODES.dll
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\obj\Debug\net9.0\refint\EX.MICROSOFT-CODES.dll
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\obj\Debug\net9.0\EX.MICROSOFT-CODES.pdb
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\obj\Debug\net9.0\EX.MICROSOFT-CODES.genruntimeconfig.cache
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\obj\Debug\net9.0\ref\EX.MICROSOFT-CODES.dll
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA Y NOMBRE\bin\Debug\net9.0\EX.MICROSOFT-CODES.exe
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA Y NOMBRE\bin\Debug\net9.0\EX.MICROSOFT-CODES.deps.json
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA Y NOMBRE\bin\Debug\net9.0\EX.MICROSOFT-CODES.runtimeconfig.json
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA Y NOMBRE\bin\Debug\net9.0\EX.MICROSOFT-CODES.dll
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA Y NOMBRE\bin\Debug\net9.0\EX.MICROSOFT-CODES.pdb
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA Y NOMBRE\obj\Debug\net9.0\EX.MICROSOFT-CODES.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA Y NOMBRE\obj\Debug\net9.0\EX.MICROSOFT-CODES.AssemblyInfoInputs.cache
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA Y NOMBRE\obj\Debug\net9.0\EX.MICROSOFT-CODES.AssemblyInfo.cs
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA Y NOMBRE\obj\Debug\net9.0\EX.MICROSOFT-CODES.csproj.CoreCompileInputs.cache
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA Y NOMBRE\obj\Debug\net9.0\EX.MICROSOFT-CODES.dll
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA Y NOMBRE\obj\Debug\net9.0\refint\EX.MICROSOFT-CODES.dll
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA Y NOMBRE\obj\Debug\net9.0\EX.MICROSOFT-CODES.pdb
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA Y NOMBRE\obj\Debug\net9.0\EX.MICROSOFT-CODES.genruntimeconfig.cache
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA Y NOMBRE\obj\Debug\net9.0\ref\EX.MICROSOFT-CODES.dll
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA-Y-NOMBRE\bin\Debug\net9.0\EX.MICROSOFT-CODES.exe
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA-Y-NOMBRE\bin\Debug\net9.0\EX.MICROSOFT-CODES.deps.json
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA-Y-NOMBRE\bin\Debug\net9.0\EX.MICROSOFT-CODES.runtimeconfig.json
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA-Y-NOMBRE\bin\Debug\net9.0\EX.MICROSOFT-CODES.dll
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA-Y-NOMBRE\bin\Debug\net9.0\EX.MICROSOFT-CODES.pdb
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA-Y-NOMBRE\obj\Debug\net9.0\EX.MICROSOFT-CODES.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA-Y-NOMBRE\obj\Debug\net9.0\EX.MICROSOFT-CODES.AssemblyInfoInputs.cache
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA-Y-NOMBRE\obj\Debug\net9.0\EX.MICROSOFT-CODES.AssemblyInfo.cs
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA-Y-NOMBRE\obj\Debug\net9.0\EX.MICROSOFT-CODES.csproj.CoreCompileInputs.cache
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA-Y-NOMBRE\obj\Debug\net9.0\EX.MICROSOFT-CODES.dll
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA-Y-NOMBRE\obj\Debug\net9.0\refint\EX.MICROSOFT-CODES.dll
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA-Y-NOMBRE\obj\Debug\net9.0\EX.MICROSOFT-CODES.pdb
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA-Y-NOMBRE\obj\Debug\net9.0\EX.MICROSOFT-CODES.genruntimeconfig.cache
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\NOTA-Y-NOMBRE\obj\Debug\net9.0\ref\EX.MICROSOFT-CODES.dll
+c:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\INVENTARIO\bin\Debug\net9.0\EX.MICROSOFT-CODES.exe
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\INVENTARIO\bin\Debug\net9.0\EX.MICROSOFT-CODES.deps.json
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\INVENTARIO\bin\Debug\net9.0\EX.MICROSOFT-CODES.runtimeconfig.json
+c:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\INVENTARIO\bin\Debug\net9.0\EX.MICROSOFT-CODES.dll
+c:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\INVENTARIO\bin\Debug\net9.0\EX.MICROSOFT-CODES.pdb
+c:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\INVENTARIO\obj\Debug\net9.0\EX.MICROSOFT-CODES.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\INVENTARIO\obj\Debug\net9.0\EX.MICROSOFT-CODES.AssemblyInfoInputs.cache
+c:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\INVENTARIO\obj\Debug\net9.0\EX.MICROSOFT-CODES.AssemblyInfo.cs
+c:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\INVENTARIO\obj\Debug\net9.0\EX.MICROSOFT-CODES.csproj.CoreCompileInputs.cache
+c:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\INVENTARIO\obj\Debug\net9.0\EX.MICROSOFT-CODES.sourcelink.json
+c:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\INVENTARIO\obj\Debug\net9.0\EX.MICROSOFT-CODES.dll
+c:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\INVENTARIO\obj\Debug\net9.0\refint\EX.MICROSOFT-CODES.dll
+c:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\INVENTARIO\obj\Debug\net9.0\EX.MICROSOFT-CODES.pdb
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\INVENTARIO\obj\Debug\net9.0\EX.MICROSOFT-CODES.genruntimeconfig.cache
+C:\Users\Arnold Gil\Downloads\GIT\EX-MICROSOFT-CODES\INVENTARIO\obj\Debug\net9.0\ref\EX.MICROSOFT-CODES.dll

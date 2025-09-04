@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "EX.MICROSOFT-CODES/1.0.0": {
+        "runtime": {
+          "EX.MICROSOFT-CODES.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EX.MICROSOFT-CODES/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
